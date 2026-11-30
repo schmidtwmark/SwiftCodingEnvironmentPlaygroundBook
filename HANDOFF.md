@@ -122,7 +122,7 @@ Shipped zips go to the website repo under `playgroundbooks/` (e.g. `playgroundbo
 | What | Where (on the MacBook Air) | Moving it |
 |---|---|---|
 | Course website + Marp slide decks (`qnd/`) | `/Users/Shared/website` | GitHub `schmidtwmark/website`, pushed. Clone it. |
-| CodeBook browser prototype (TypeScript, Vite, CodeMirror) | `/Users/Shared/codebook` | **Local git only, no remote.** Push it to GitHub or copy it before leaving the Air. Its `DESIGN.md` holds the architecture. |
+| CodeBook browser prototype (TypeScript, Vite, CodeMirror) | `/Users/Shared/codebook` | GitHub `schmidtwmark/codebook` (private), pushed. Clone it, then `npm install`. Its `DESIGN.md` holds the architecture; `npm test`, `npx tsc -p tsconfig.json --noEmit` and `npm run build` check it. |
 | Game Design deliverables, snapshots, screenshots | `~/Documents/GameDesignBook-out` (46 MB) | Not in git. Copy by hand if wanted. |
 | Final-project tracking data and Turtle code checker | `/Users/Shared/qnd-final-projects` | **Contains student data.** Never commit or publish. Copy by hand only if needed. |
 
